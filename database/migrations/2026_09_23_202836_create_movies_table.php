@@ -14,8 +14,8 @@ return new class extends Migration
         Schema::create('movies', function (Blueprint $table) {
             $table->id();
             $table->string('title');
-            $table->text('synopsis')->nullable();
-            $table->string('image_url')->nullable();
+            $table->text('synopsis');
+            $table->string('image_url');
             $table->timestamps();
         });
     }

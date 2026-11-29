@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('movie_id')->constrained()->onDelete('cascade');
             $table->foreignId('platform_id')->constrained()->onDelete('cascade');
-            $table->string('url')->nullable(); // Enlace directo a la película en esta plataforma
+            $table->string('url'); // Enlace directo a la película en esta plataforma
             $table->timestamps();
         });
     }

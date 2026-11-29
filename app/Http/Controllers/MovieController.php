@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Movie;
 use Illuminate\Http\Request;
+use App\Http\Resources\MovieResource;
 
 class MovieController extends Controller
 {
@@ -13,7 +14,7 @@ class MovieController extends Controller
 
         return response()->json([
             'status' => true,
-            'data'   => $movies
+            'data'   => MovieResource::collection($movies),
         ], 200);
     }
 
