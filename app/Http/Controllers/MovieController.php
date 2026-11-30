@@ -10,7 +10,7 @@ class MovieController extends Controller
 {
     public function index()
     {
-        $movies = Movie::with('platforms')->latest()->get();
+        $movies = Movie::with('platforms')->latest()->take(24)->get();
 
         return response()->json([
             'status' => true,
